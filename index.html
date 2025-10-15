@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sliding Puzzle Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-container">
+    <h1>Sliding Puzzle Game</h1>
+
+    <div class="stats">
+      <p>Moves: <span id="moves">0</span></p>
+      <p>Time: <span id="timer">00:00</span></p>
+    </div>
+
+    <div class="board" id="board"></div>
+
+    <div class="controls">
+      <button id="shuffle">Shuffle</button>
+      <button id="reset">Reset</button>
+    </div>
+  </div>
+
+  <div id="win-popup" class="popup hidden">
+    <div class="popup-content">
+      <h2>🎉 You Solved It!</h2>
+      <p>You completed the puzzle in <span id="final-moves">0</span> moves and <span id="final-time">00:00</span>!</p>
+      <button id="close-popup">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
